@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Home :: TechAware</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Google fonts-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--Font awesome icons link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/constructing.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container container-nav">
+            <div class="logo">
+                <img src="" alt="Logo"> <br>
+                <span><small>Tech Aware Consult</small></span>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="consultancy.html">Consultancy</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="page-head" class="bg-color-secondary">
+        <div class="container">
+            <div class="hero-texts">
+                <p class="hero-subtitle">Consultancy</p>
+                <h1>Partner with experts to plan, implement and scale your IT strategy</h1>
+                <p>Tell us your goals. We will match you with a specialist and propose a tailored engagement within 24 -
+                    48 hours.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="consultPage" class="bg-color-tertiary">
+        <div class="container container-consultPage">
+            <main class="consult-main bg-color-light">
+                <div class="expertise">
+                    <h3>Areas of Expertise</h3>
+                    <article class="bg-color-tertiary">
+                        <h4>IT Strategy and Architecture</h4>
+                        <p>Roadmaps, governance and reference architectures aligned to business outcomes</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <h4>Network Assessment & Hardening</h4>
+                        <p>Baseline, segment and secure networks to reduce risk and improve resilience</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <h4>Cloud Adoption and DevOps</h4>
+                        <p>Migrations, IaC, CI/CD and cost optimization across AWS, Azure and GCP</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <h4>Data & Analytics</h4>
+                        <p>Data pipelines, BI and ML Foundations for decision-grade insights</p>
+                    </article>
+                </div>
+
+                <div class="how-it-works">
+                    <h3>How it Works</h3>
+                    <article class="bg-color-tertiary">
+                        <span class="bg-color-accent">1</span>
+                        <h4>Submit Request</h4>
+                        <p>Share your objectives, scope and timeline</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <span class="bg-color-accent">2</span>
+                        <h4>Expert Match</h4>
+                        <p>We assign a consultant with relevant domain epertise</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <span class="bg-color-accent">3</span>
+                        <h4>Proposal</h4>
+                        <p>Receive plan, milestones and transparent pricing</p>
+                    </article>
+
+                    <article class="bg-color-tertiary">
+                        <span class="bg-color-accent">4</span>
+                        <h4>Engage</h4>
+                        <p>Kick off and deliver outcomes iteratively</p>
+                    </article>
+                </div>
+            </main>
+
+            <aside class="consult-aside">
+
+                <form method="POST" id="consultancyForm" class="consult-form bg-color-light">
+                    <h3>Request a Consultation</h3>
+                    <select class="frm-stretch" name="service">
+                        <option>Migrations</option>
+                        <option>Networking / Network Assessment & Hardening</option>
+                        <option>IT Strategy & Architecture</option>
+                        <option>Data & Analytics</option>
+                        <option>Others</option>
+                    </select>
+
+                    <input type="text" name="fullName" class="frm-share-2" placeholder="Your name">
+                    <input type="text" name="company" class="frm-share-2" placeholder="Your company">
+                    <input type="text" name="email" class="frm-share-2" placeholder="Work email">
+                    <input type="text" name="scheduleDate" class="frm-share-2" placeholder="Schedule Date">
+
+                    <textarea name="projectBrief" class="frm-stretch"
+                        placeholder="Project brief (scope, goals, timeline, etc)"></textarea>
+
+                    <input name="budget" class="frm-stretch" type="text" placeholder="Budet range">
+
+                    <input type="hidden" id="utm_source" name="utm_source">
+                    <input type="hidden" id="utm_medium" name="utm_medium">
+                    <input type="hidden" id="utm_campaign" name="utm_campaign">
+
+                    <input type="submit" class="frm-stretch btn-primary" value="Submit Request">
+
+                    <label id="response"></label>
+                </form>
+
+                <article class="bg-color-light">
+                    <h3>Need immediate help?</h3>
+                    <a href="javascript:void" class="btn btn-accent">Call our team @ <br> +2348061101010</a>
+                    <a href="javascript:void" class="btn btn-light">Email our team @ <br>
+                        admin@techawareconsult@gmail.com</a>
+                </article>
+            </aside>
+        </div>
+
+    </section>
+
+    <section id="partners">
+        <div class="container">
+            <div class="partners-head">
+                <h3 class="title-with-rider">Trusted by Partners</h3>
+                <p>We collaborate with leading organizations</p>
+            </div>
+
+            <div class="partners-stats">
+                <article>
+                    <p>Partner 1</p>
+                </article>
+
+                <article>
+                    <p>Partner 2</p>
+                </article>
+
+                <article>
+                    <p>Partner 3</p>
+                </article>
+
+                <article>
+                    <p>Partner 4</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container container-footer">
+            <div class="foot-note">
+                <h3>Tech Aware Consult</h3>
+                <p>Delivering high-impact IT training and consultancy for individuals and organizations.</p>
+                <span>&copy 2025 Tech Aware Consult. All rights reserved</span>
+            </div>
+
+            <div class="quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="consultancy.html">Consultancy</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="foot-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa fa-envelope-o"></i>info@techawareconsult.com</li>
+                    <li><i class="fa fa-phone"></i>+2348061101010</li>
+                    <li><i class="fa fa-map-marker"></i>Flat 16 JoJosh Mall, Umez Eronini Street Ikenegbu Owerri, Imo
+                        State Nigeria</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js" type="text/javascript"></script>
+    <script src="js/consult.js" type="text/javascript"></script>
+</body>
+
+</html>
